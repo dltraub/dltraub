@@ -1,5 +1,5 @@
-## Hi there 👋
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=4000&pause=1000&multiline=true&width=450&lines=Mechatronics+%26+Robotics+Student+at+TUM)](https://git.io/typing-svg)
+## Hi there 👋 I am Daniel
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=4000&pause=1000&multiline=true&width=450&lines=Mechatronics+%26+Robotics+Student+at+TUM;I+love+Croissants)](https://git.io/typing-svg)
 <!--
 **dltraub/dltraub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
